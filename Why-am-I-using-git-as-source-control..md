@@ -1,0 +1,2 @@
+The reason why I am using git as source control for this project is because, its easy to use, it is industry standard, its the first one I learned.
+First, git has great documentation but its also very easy to get into as it is very intuitive. Secondly, git is one of the most used source controls in the industry, so learning and using an industry standard is a smart thing to do. Lastly, git is the very first source control I learned so with this project I wanted to stick with something that I am already comfortable with.
